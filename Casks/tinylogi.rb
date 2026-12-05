@@ -2,10 +2,10 @@ cask "tinylogi" do
   version "0.4.1"
   sha256 "285b70bb4d45443d20667c78483928caf911b2b1c2bbec40d4fbb872eab46a4e"
 
-  url "https://github.com/D3v01dZA/tinylogi/releases/download/v#{version}/Tinylogi-#{version}.zip"
+  url "https://github.com/Devoid-Software/tinylogi/releases/download/v#{version}/Tinylogi-#{version}.zip"
   name "tinylogi"
   desc "Minimal config daemon for Logitech HID++ mice"
-  homepage "https://github.com/D3v01dZA/tinylogi"
+  homepage "https://github.com/Devoid-Software/tinylogi"
 
   depends_on macos: :ventura
 
